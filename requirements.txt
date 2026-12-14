@@ -1,0 +1,11 @@
+datasets
+pandas
+numpy
+matplotlib
+seaborn
+nltk
+scikit-learn
+nrclex
+textblob
+torch
+transformers
